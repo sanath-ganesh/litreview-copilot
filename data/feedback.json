@@ -1,0 +1,27 @@
+[
+  {
+    "topic": "Large language models in healthcare diagnostics",
+    "duration_sec": 12.83,
+    "rating": 4
+  },
+  {
+    "topic": "Reinforcement learning for robot navigation",
+    "duration_sec": 11.44,
+    "rating": 5
+  },
+  {
+    "topic": "Bias and fairness in facial recognition systems",
+    "duration_sec": 10.92,
+    "rating": 3
+  },
+  {
+    "topic": "Federated learning for medical data",
+    "duration_sec": 13.12,
+    "rating": 4
+  },
+  {
+    "topic": "Explainable AI for credit scoring",
+    "duration_sec": 9.57,
+    "rating": 2
+  }
+]

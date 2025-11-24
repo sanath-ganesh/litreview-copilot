@@ -1,0 +1,103 @@
+# -------------------------
+# Python ignores
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.log
+
+# Byte-compiled / optimized / DLL files
+*.dll
+*.so
+*.dylib
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+.env.bak
+.litreviewenv/
+.venv/
+
+# Pipenv / Poetry
+Pipfile.lock
+poetry.lock
+
+# -------------------------
+# Environment + Secrets
+# -------------------------
+.env
+.env.local
+*.env
+*.key
+*.secret
+
+# -------------------------
+# CrewAI / tool cache
+# -------------------------
+crewai_cache/
+logs/
+tmp/
+artifacts/
+output/
+results/
+*.jsonl
+
+# -------------------------
+# IDE files
+# -------------------------
+.vscode/
+.vscode/*
+.idea/
+*.iml
+
+# -------------------------
+# Jupyter
+# -------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Ollama
+# -------------------------
+# (Ollama stores models globally, not in your repo, but include these in case)
+ollama/
+models/
+*.gguf
+
+# -------------------------
+# Project-specific
+# -------------------------
+# Cache for Tavily or other tools
+tavily_cache/
+search_cache/
+
+
+# Video output for assignment
+*.mp4
+*.mov
+
+# PDFs + reports (generated)
+*.pdf
+
+# Demo recordings
+demo/
+recordings/
+
+# Build artifacts for assignment
+report/
+presentation/
